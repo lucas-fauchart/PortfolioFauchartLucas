@@ -16,7 +16,7 @@ export default function PiedPage() {
         <Link href="https://www.linkedin.com/in/lucas-fauchart-0343a8297/" isExternal _hover={{ transform: "scale(1.2)", color: "#999" }} transition="all 0.2s ease" _focus={{ boxShadow: "none", outline: "none" }} >
           <LuLinkedin size={32} color="#FFFFFF" />
         </Link>
-        <Link href="mailto:lucasfauchart75@gmail.com" isExternal as="a" _hover={{ transform: "scale(1.2)", color: "#999" }} transition="all 0.2s ease" _focus={{ boxShadow: "none", outline: "none" }} >
+        <Link href="mailto:lucasfauchart75@gmail.com" _hover={{ transform: "scale(1.2)", color: "#999" }} transition="all 0.2s ease" _focus={{ boxShadow: "none", outline: "none" }} >
           <LuMail size={32} color="#FFFFFF" />
         </Link>
         <Link href="tel:+33610333434" isExternal as="a" _hover={{ transform: "scale(1.2)", color: "#999" }} transition="all 0.2s ease" _focus={{ boxShadow: "none", outline: "none" }} >

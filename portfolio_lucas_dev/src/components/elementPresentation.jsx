@@ -23,21 +23,20 @@ export default function ElementPresentation({ texte, nom, date, image, projetTel
 
           <Flex justify={{ base: "center", md: "center", lg:"flex-end" }} align="center" gap={2} mt={8} bflexWrap="wrap">
 
-            {lienSiteInternet && (
-              <IconButton href={lienSiteInternet} isExternal as={Link} color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"}borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth : 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s" }}><LuGlobe size={20} color="#FFFFFF"/></IconButton>
-            )}
-            
             {pdfTelecharge && (
               <IconButton as={Link} href={pdfTelecharge} download isExternal color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"} borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth: 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s",}}> <LuFileText size={20} color="#FFFFFF" /> </IconButton>
+            )}
+
+            {projetTelecharge && (
+              <IconButton as={Link} href={projetTelecharge} download isExternal color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"}borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth : 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s" }}><LuDownload size={20} color="#FFFFFF"/></IconButton>
             )}
 
             {lienGitHub && (
               <IconButton href={lienGitHub} isExternal as={Link} color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"}borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth : 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s" }}><LuGithub size={20} color="#FFFFFF"/></IconButton>
             )}
 
-            
-            {projetTelecharge && (
-              <IconButton as={Link} href={projetTelecharge} download isExternal color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"}borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth : 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s" }}><LuDownload size={20} color="#FFFFFF"/></IconButton>
+            {lienSiteInternet && (
+              <IconButton href={lienSiteInternet} isExternal as={Link} color={"#FFFFFF"} bg={"#3D4249"} w={"0%"} size={"sm"}borderRadius="full" py={6} px={6} borderWidth={3} _hover={{ bg: "transparent", color: "#FFFFFF", borderWidth : 3, borderStyle: "solid", borderColor: "#FFFFFF", transition: "0.3s" }}><LuGlobe size={20} color="#FFFFFF"/></IconButton>
             )}
 
             {/*

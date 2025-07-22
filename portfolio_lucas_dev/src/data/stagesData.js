@@ -5,6 +5,7 @@ export const stagesBTSSIO  = {
         imageStage: "/images/stages/girv.png",
         lienSiteInternet: "https://www.girv.com/",
         pdfTelecharge: "/telechargement/stages/girv_rapportStage_portfolioLucasDev.pdf",
+        lienGitHub: "https://github.com/lucas-fauchart/Stage-GIRV",
         description: `Lors de mon stage au sein du GIRV à Vernon, j’ai participé, en équipe de trois, au développement d’une 
             application mobile en React Native. Destinée à améliorer la communication entre les membres de l’association, elle 
             permettait de créer un profil, d’échanger via une messagerie, de participer à des discussions et de consulter les 

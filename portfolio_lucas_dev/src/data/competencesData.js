@@ -132,7 +132,7 @@ export const competencesData = {
     logos: [
       "/images/competences/designModelisation/figma.png",
       "/images/competences/designModelisation/blender.png",
-      "/images/competences/designModelisation/UML.png",
+      "/images/competences/designModelisation/uml.png",
     ],
     noms: [
       "Figma",
@@ -177,7 +177,7 @@ export const competencesData = {
   moteursJeu: {
     title: "Moteurs de jeu",
     logos: [
-      "/images/competences/moteursJeu/Unity.png"
+      "/images/competences/moteursJeu/unity.png"
     ],
     noms: [
       "Unity",
@@ -190,7 +190,7 @@ export const competencesData = {
   cms: {
     title: "CMS",
     logos: [
-      "/images/competences/CMS/wordpress.png"
+      "/images/competences/cms/wordpress.png"
     ],
     noms: [
       "Wordpress",

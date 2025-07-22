@@ -4,6 +4,7 @@ export const projetsData = {
         date: "Crée le 03/05/25",
         imageProjet: "/images/projets/personnel/monPortfolioActuel.png",
         lienSiteInternet: "lucas-fauchart.com",
+        lienGitHub: "https://github.com/lucas-fauchart/Mon-portfolio",
         description: `Ce projet est mon portfolio actuel, réalisé avec Next.js et Chakra UI. Il a pour but de présenter mes 
             projets, compétences, certifications, veilles technologiques et mon CV, tout comme mon ancien portfolio, mais avec une 
             structure plus moderne, performante et professionnelle.`,
@@ -19,7 +20,7 @@ export const projetsData = {
         date: "Crée le 02/12/24",
         imageProjet: "/images/projets/personnel/foretDesOmbres.png",
         projetTelecharge: "telechargement/projets/personnel/foret_des_ombres_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/Foret-des-ombres",
         description: `Ce projet est un jeu vidéo développé sur Visual Studio en utilisant le langage C# avec l'interface Windows 
             Forms. Il s'agit d'un RPG 2D simple dans lequel le joueur incarne l’un des cinq personnages disponibles, chacun ayant 
             pour mission de combattre des ennemis à l’aide d’armes et de potions trouvées dans une forêt mystérieuse. Le jeu intègre 
@@ -31,7 +32,7 @@ export const projetsData = {
         date: "Crée le 17/06/24",
         imageProjet: "/images/projets/personnel/pixelRun.png",
         projetTelecharge: "telechargement/projets/personnel/pixel_run_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/Pixel-Run",
         description: `Ce projet est un jeu vidéo développé avec le moteur Unity et le langage de programmation C#. Intitulé Pixel 
             Run, il s’agit d’un jeu de course infinie en 2D dans lequel le joueur doit éviter des ennemis sur son chemin tout en 
             essayant d’augmenter son score. Le gameplay dynamique et addictif s’inspire de titres populaires comme Subway Surfers. 
@@ -54,7 +55,7 @@ export const projetsData = {
         date: "du 07/03/24 au 07/04/24",
         imageProjet: "/images/projets/btsSio/tkt.png",
         projetTelecharge: "telechargement/projets/btsSio/tkt_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/TKT",
         description: `Le projet a été réalisé pour l’agence TKT, spécialisée dans le développement d’applications web et mobiles 
             pour accompagner la transformation digitale de ses clients. En équipe de trois, nous avons développé une application 
             interne pour les employés de Disneyland Paris, en utilisant la librairie ReactJS, une API REST sécurisée avec Node.js et 
@@ -67,7 +68,7 @@ export const projetsData = {
         date: "du 15/11/24 au 16/12/24",
         imageProjet: "/images/projets/btsSio/prep_order.png",
         projetTelecharge: "telechargement/projets/btsSio/prep_order_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/Prep-Order",
         description: `Le projet a été réalisé pour l’entreprise Intermarché, dans le cadre de la modernisation des outils de 
             gestion logistique de sa base de Heudebouville. En équipe de deux, nous avons conçu une application client-serveur en C# 
             avec SQL Server, permettant de suivre et d’optimiser les préparations de commande en entrepôt. À partir d’un cahier des *
@@ -80,7 +81,7 @@ export const projetsData = {
         date: "du 27/09/24 au 11/10/24",
         imageProjet: "/images/projets/btsSio/satomas.png",
         projetTelecharge: "telechargement/projets/btsSio/satomas_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/Satomas",
         description: `Le projet a été réalisé pour l’entreprise Maintenance Aero Services (MAS), spécialisée dans les opérations 
         de maintenance aéronautique sur avions commerciaux court et moyen-courrier. En équipe de deux, nous avons conçu un site 
         web permettant de visualiser, ajouter, modifier et supprimer des pièces d’avion, en utilisant le framework Symfony 7 
@@ -92,7 +93,7 @@ export const projetsData = {
         date: "du 20/09/24 au 18/10/24",
         imageProjet: "/images/projets/btsSio/comeleon.png",
         projetTelecharge: "telechargement/projets/btsSio/comeleon_portfolio_lucas_dev.zip",
-        lienGitHub: "RIEN",
+        lienGitHub: "https://github.com/lucas-fauchart/Comeleon",
         description: `Le projet a été réalisé pour l’agence Comeleon, spécialisée dans la création de sites et d'applications 
             pour développer la visibilité de ses clients. En équipe de deux, nous avons conçu un site web pour une entreprise de 
             bien-être, L’Art du Bain, en utilisant le framework Symfony 7 et une base de données MySQL. À partir d’un cahier des 

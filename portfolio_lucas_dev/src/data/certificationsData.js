@@ -9,6 +9,13 @@ export const certificationsData = {
       "/images/certifications/cnilAtelierRGPD/module3.png",
       "/images/certifications/cnilAtelierRGPD/module4.png",
       "/images/certifications/cnilAtelierRGPD/module5.png",
+    ],
+    nomImage: [
+      "Certificat CNIL module 1 RGPD - notions clés.",
+      "Certificat CNIL module 2 RGPD - principes de la protection des données.",
+      "Certificat CNIL module 3 RGPD - responsabilités des acteurs.",
+      "Certificat CNIL module 4 RGPD - DPO et outils de conformité.",
+      "Certificat CNIL module 5 RGPD - collectivités territoriales",
     ]
   },
   secNumAcademieANSSI: {
@@ -17,6 +24,9 @@ export const certificationsData = {
     imageCertification: "/images/certifications/secNumAcademieANSSI/secNumAcademieANSSI.png",
     images: [
       "/images/certifications/secNumAcademieANSSI/certificatSecNumAcademieANSSI.png"
+    ],
+    nomImage: [
+      "Certificat ANSSI SecNum Académie – sécurité des appareils et informations en ligne.",
     ]
   },
   ciscoNetworkingAcademy: {
@@ -27,7 +37,12 @@ export const certificationsData = {
       "/images/certifications/ciscoNetworkingAcademy/badgeItEssentials.png",
       "/images/certifications/ciscoNetworkingAcademy/badgeCybersecurityEssensials.png",
       "/images/certifications/ciscoNetworkingAcademy/badgeIntroductionToCybersecurity.png"
-    ]
+    ],
+    nomImage: [
+    "Badge Cisco Networking Academy – IT Essentials, bases informatiques.",
+    "Badge Cisco Networking Academy – Cybersecurity Essentials, initiation à la cybersécurité.",
+    "Badge Cisco Networking Academy – Introduction à la cybersécurité."
+  ]
   },
   cursa: {
     nom: "Cursa",
@@ -44,6 +59,10 @@ export const certificationsData = {
     images: [
       "/images/certifications/freeCodeCamp/introductionJavaScriptGenerateurPyramide1.png",
       "/images/certifications/freeCodeCamp/introductionJavaScriptGenerateurPyramide2.png",
+    ],
+    nomImage: [
+      "Projet FreeCodeCamp – Générateur de pyramide JavaScript, partie 1.",
+      "Projet FreeCodeCamp – Générateur de pyramide JavaScript, partie 2."
     ]
   },
   pix: {
@@ -52,6 +71,9 @@ export const certificationsData = {
     imageCertification: "/images/certifications/pix/pix.png",
     images: [
       "/images/certifications/pix/certificatPix.png"
+    ],
+    nomImage: [
+      "Certificat PIX – compétences numériques essentielles."
     ]
   },
   projetVoltaire: {
@@ -60,6 +82,9 @@ export const certificationsData = {
     imageCertification: "/images/certifications/projetVoltaire/projetVoltaire.png",
     images: [
       "/images/certifications/projetVoltaire/certificatProjetVoltaire.png"
+    ],
+    nomImage: [
+      "Certificat Projet Voltaire – maîtrise de l’orthographe et qualité de l’écriture."
     ]
   },
 };

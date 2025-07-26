@@ -25,13 +25,13 @@ export default function MesCompetences() {
         <path d="M0 138L1920 16L1920 0L0 0Z" fill="#1F2126"/>
       </Box>  
 
-      {groupesAvecPlusieursLogos.map(({ title, logos, noms, niveaux }, index) => (
-        <BoxCompetence key={index} title={title} logos={logos} noms={noms} niveaux={niveaux}/>
+      {groupesAvecPlusieursLogos.map(({ title, logos, noms, niveaux, nomLogos }, index) => (
+        <BoxCompetence key={index} title={title} logos={logos} noms={noms} niveaux={niveaux} nomImage={nomLogos}/>
       ))} 
 
       <Grid templateColumns={["repeat(1, 1fr)", "repeat(2, 1fr)", "repeat(3, 1fr)"]} w={"100%"} gap={{ base: 12, md: 4, lg: 4 }} px={{ base: 4, md: 16, lg: 48 }} pb={14} justifyItems="center" >
-        {groupesAvecUnSeulLogo.map(({ title, logos, noms, niveaux }, index) => (
-          <BoxCompetence key={index} title={title} logos={logos} noms={noms} niveaux={niveaux} noMarginBottom fullWidth/>
+        {groupesAvecUnSeulLogo.map(({ title, logos, noms, niveaux, nomLogos }, index) => (
+          <BoxCompetence key={index} title={title} logos={logos} noms={noms} niveaux={niveaux} nomImage={nomLogos} noMarginBottom fullWidth/>
         ))}
       </Grid> 
 

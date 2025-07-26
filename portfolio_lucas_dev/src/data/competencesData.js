@@ -31,7 +31,7 @@ export const competencesData = {
       "Intermédiaire",
       "Les bases",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo du langage JavaScript",
       "Logo du langage PHP",
       "Logo du langage HTML",
@@ -72,7 +72,7 @@ export const competencesData = {
       "Les bases",
       "Les bases",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo de la bibliothèque React",
       "Logo de la bibliothèque React Native",
       "Logo du framework Symfony",
@@ -94,10 +94,7 @@ export const competencesData = {
     niveaux: [
       "Avancé",
     ],
-    altLogos: [
-      "Logo de la bibliothèque React",
-    ],
-    altLogos: [
+    nomLogos: [
       "Logo représentant une API Rest"
     ]
   },
@@ -122,7 +119,7 @@ export const competencesData = {
       "Intermédiaire",
       "Avancé",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo de la base de données MongoDB",
       "Logo de la base de données MySQL",
       "Logo de la base de données SQL Server",
@@ -156,7 +153,7 @@ export const competencesData = {
       "Intermédiaire",
       "Intermédiaire",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo de l’éditeur de code Visual Studio Code",
       "Logo de la plateforme GitHub",
       "Logo de l’outil GitKraken pour Git",
@@ -183,7 +180,7 @@ export const competencesData = {
       "Les bases",
       "Les bases",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo de l’outil de design Figma",
       "Logo du logiciel de modélisation 3D Blender",
       "Icône représentant UML pour la modélisation"
@@ -216,7 +213,7 @@ export const competencesData = {
       "Intermédiaire",
       "Intermédiaire",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo de l’outil de gestion de projets Trello",
       "Logo de l’application d’organisation Notion",
       "Logo de l’outil de design Canvas",
@@ -237,7 +234,7 @@ export const competencesData = {
     niveaux: [
       "Intermédiaire",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo du moteur de jeu Unity"
     ]
   },
@@ -253,7 +250,7 @@ export const competencesData = {
     niveaux: [
       "Intermédiaire",
     ],
-    altLogos: [
+    nomLogos: [
       "Logo du CMS WordPress"
     ]
   },

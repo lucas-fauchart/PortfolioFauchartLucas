@@ -2,7 +2,7 @@
 
 import { Box, Text, Wrap, WrapItem, Image, VStack } from "@chakra-ui/react";
 
-export default function BoxCompetence({ title, logos = [], noms = [], niveaux = [], noMarginBottom = false, fullWidth = false}) {
+export default function BoxCompetence({ title, logos = [], noms = [], niveaux = [], noMarginBottom = false, fullWidth = false, nomImage = []}) {
 
   return (
     <Box bg="#1F2126" p={10} mx={"auto"} borderRadius="xl"  w={fullWidth ? "90%" : "80%"} mb={noMarginBottom ? 0 : 14} h="100%">
@@ -19,7 +19,7 @@ export default function BoxCompetence({ title, logos = [], noms = [], niveaux = 
             <VStack align="center">
 
               <Box bg="#FFFFFF" borderRadius="full" boxSize={{ base: "60px", md: "80px" }} overflow="hidden" display="flex" alignItems="center" justifyContent="center" mx={6}>
-                <Image src={logo} alt={`logo-${index}`} boxSize={{ base: "42px", md: "60px" }} objectFit="cover"/>
+                <Image src={logo} alt={nomImage[index] || ""} boxSize={{ base: "42px", md: "60px" }} objectFit="cover"/>
               </Box>
 
               <Text color="white" fontSize={{ base: "xs", md: "md" }} textAlign="center" maxW={{ base: "136px", md: "136px" }} mt={2}>

@@ -33,9 +33,9 @@ export default function MesProjets() {
       {selection === "BTS SIO" && (
         <Box>
           {projetsBTSSIOAffichees.map((key) => {
-            const { nom, description, imageProjet, projetTelecharge, date, lienGitHub, lienSiteInternet } = projetsBTSSIO[key];
+            const { nom, description, imageProjet, projetTelecharge, date, lienGitHub, lienSiteInternet, nomImage} = projetsBTSSIO[key];
             return (
-              <ElementPresentation key={key} nom={nom} texte={description} date={date} projetTelecharge={projetTelecharge} image={imageProjet} lienGitHub={lienGitHub} lienSiteInternet={lienSiteInternet}/>
+              <ElementPresentation key={key} nom={nom} texte={description} date={date} projetTelecharge={projetTelecharge} image={imageProjet} lienGitHub={lienGitHub} lienSiteInternet={lienSiteInternet} nomImage={nomImage} />
             );
           })}
         </Box>

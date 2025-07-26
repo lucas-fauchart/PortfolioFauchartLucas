@@ -30,6 +30,16 @@ export const competencesData = {
       "Intermédiaire",
       "Intermédiaire",
       "Les bases",
+    ],
+    altLogos: [
+      "Logo du langage JavaScript",
+      "Logo du langage PHP",
+      "Logo du langage HTML",
+      "Logo du langage CSS",
+      "Logo du langage Python",
+      "Logo du langage SQL",
+      "Logo du langage C Sharp",
+      "Logo du langage VBA"
     ]
   },
 
@@ -61,6 +71,15 @@ export const competencesData = {
       "Intermédiaire",
       "Les bases",
       "Les bases",
+    ],
+    altLogos: [
+      "Logo de la bibliothèque React",
+      "Logo de la bibliothèque React Native",
+      "Logo du framework Symfony",
+      "Logo du framework Next.js",
+      "Logo de l’outil Vite.js",
+      "Logo de la bibliothèque Three.js",
+      "Logo de la bibliothèque Babylon.js"
     ]
   },
 
@@ -74,6 +93,12 @@ export const competencesData = {
     ],
     niveaux: [
       "Avancé",
+    ],
+    altLogos: [
+      "Logo de la bibliothèque React",
+    ],
+    altLogos: [
+      "Logo représentant une API Rest"
     ]
   },
 
@@ -96,6 +121,12 @@ export const competencesData = {
       "Avancé",
       "Intermédiaire",
       "Avancé",
+    ],
+    altLogos: [
+      "Logo de la base de données MongoDB",
+      "Logo de la base de données MySQL",
+      "Logo de la base de données SQL Server",
+      "Logo de l’outil phpMyAdmin pour gérer les bases de données"
     ]
   },
 
@@ -124,6 +155,14 @@ export const competencesData = {
       "Avancé",
       "Intermédiaire",
       "Intermédiaire",
+    ],
+    altLogos: [
+      "Logo de l’éditeur de code Visual Studio Code",
+      "Logo de la plateforme GitHub",
+      "Logo de l’outil GitKraken pour Git",
+      "Logo du client FTP FileZilla",
+      "Logo de l’environnement Visual Studio",
+      "Logo de l’outil WampServer pour serveur local"
     ]
   },
 
@@ -143,6 +182,11 @@ export const competencesData = {
       "Intermédiaire",
       "Les bases",
       "Les bases",
+    ],
+    altLogos: [
+      "Logo de l’outil de design Figma",
+      "Logo du logiciel de modélisation 3D Blender",
+      "Icône représentant UML pour la modélisation"
     ]
   },
 
@@ -171,6 +215,14 @@ export const competencesData = {
       "Avancé",
       "Intermédiaire",
       "Intermédiaire",
+    ],
+    altLogos: [
+      "Logo de l’outil de gestion de projets Trello",
+      "Logo de l’application d’organisation Notion",
+      "Logo de l’outil de design Canvas",
+      "Logo du logiciel Microsoft Word",
+      "Logo du logiciel Microsoft Excel",
+      "Logo du logiciel Microsoft PowerPoint"
     ]
   },
 
@@ -184,6 +236,9 @@ export const competencesData = {
     ],
     niveaux: [
       "Intermédiaire",
+    ],
+    altLogos: [
+      "Logo du moteur de jeu Unity"
     ]
   },
 
@@ -197,6 +252,9 @@ export const competencesData = {
     ],
     niveaux: [
       "Intermédiaire",
+    ],
+    altLogos: [
+      "Logo du CMS WordPress"
     ]
   },
 };

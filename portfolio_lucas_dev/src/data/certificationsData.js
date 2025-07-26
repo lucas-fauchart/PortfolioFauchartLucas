@@ -3,6 +3,7 @@ export const certificationsData = {
     nom: "CNIL - Atelier RGPD",
     description: "Formation pour comprendre les bases du RGPD et apprendre à protéger les données personnelles.",
     imageCertification: "/images/certifications/cnilAtelierRGPD/cnilAtelierRGPD.png",
+    nomImageCertification: "Logo de l’atelier RGPD de la CNIL",
     images: [
       "/images/certifications/cnilAtelierRGPD/module1.png",
       "/images/certifications/cnilAtelierRGPD/module2.png",
@@ -15,13 +16,14 @@ export const certificationsData = {
       "Certificat CNIL module 2 RGPD - principes de la protection des données.",
       "Certificat CNIL module 3 RGPD - responsabilités des acteurs.",
       "Certificat CNIL module 4 RGPD - DPO et outils de conformité.",
-      "Certificat CNIL module 5 RGPD - collectivités territoriales",
+      "Certificat CNIL module 5 RGPD - collectivités territoriales.",
     ]
   },
   secNumAcademieANSSI: {
     nom: "SecNum Académie ANSSI",
     description: "Cours sur les règles simples pour sécuriser ses appareils et ses informations en ligne.",
     imageCertification: "/images/certifications/secNumAcademieANSSI/secNumAcademieANSSI.png",
+    nomImageCertification: "Logo de la formation SecNum Académie de l’ANSSI",
     images: [
       "/images/certifications/secNumAcademieANSSI/certificatSecNumAcademieANSSI.png"
     ],
@@ -33,6 +35,7 @@ export const certificationsData = {
     nom: "Cisco Networking Academy",
     description: "Initiation à la cybersécurité, aux réseaux et aux bases de l’informatique.",
     imageCertification: "/images/certifications/ciscoNetworkingAcademy/ciscoNetworkingAcademy.png",
+    nomImageCertification: "Logo de la Cisco Networking Academy",
     images: [
       "/images/certifications/ciscoNetworkingAcademy/badgeItEssentials.png",
       "/images/certifications/ciscoNetworkingAcademy/badgeCybersecurityEssensials.png",
@@ -48,6 +51,7 @@ export const certificationsData = {
     nom: "Cursa",
     description: "Formation en ligne pour apprendre les bases du développement web et mobile.",
     imageCertification: "/images/certifications/cursa/cursa.png",
+    nomImageCertification: "Logo de la plateforme de formation Cursa",
     images: [
       "/images/certifications/cursa/certificatCursaReactReactNative.png"
     ]
@@ -56,6 +60,7 @@ export const certificationsData = {
     nom: "FreeCodeCamp",
     description: "Permet d’apprendre à programmer avec plusieurs langages et outils du web pour renforcer ses compétences en code.",
     imageCertification: "/images/certifications/freeCodeCamp/freeCodeCamp.png",
+    nomImageCertification: "Logo de la plateforme de formation FreeCodeCamp",
     images: [
       "/images/certifications/freeCodeCamp/introductionJavaScriptGenerateurPyramide1.png",
       "/images/certifications/freeCodeCamp/introductionJavaScriptGenerateurPyramide2.png",
@@ -69,6 +74,7 @@ export const certificationsData = {
     nom: "PIX",
     description: "Certification des compétences numériques essentielles pour travailler efficacement avec les outils informatiques.",
     imageCertification: "/images/certifications/pix/pix.png",
+    nomImageCertification: "Logo de la certification PIX",
     images: [
       "/images/certifications/pix/certificatPix.png"
     ],
@@ -80,6 +86,7 @@ export const certificationsData = {
     nom: "Projet Voltaire",
     description: "Formation pour mieux maîtriser l’orthographe et la qualité de l’écriture.",
     imageCertification: "/images/certifications/projetVoltaire/projetVoltaire.png",
+    nomImageCertification: "Logo de la certification Projet Voltaire",
     images: [
       "/images/certifications/projetVoltaire/certificatProjetVoltaire.png"
     ],

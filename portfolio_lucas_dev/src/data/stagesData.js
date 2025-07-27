@@ -3,6 +3,7 @@ export const stagesBTSSIO  = {
         nom: "Girv",
         date: "du 06/01/25 au 14/02/25",
         imageStage: "/images/stages/girv.png",
+        nomImage: "Logo de l'association du GIRV",
         lienSiteInternet: "https://www.girv.com/",
         pdfTelecharge: "/telechargement/stages/girv_rapportStage_portfolioLucasDev.pdf",
         lienGitHub: "https://github.com/lucas-fauchart/Stage-GIRV",
@@ -16,6 +17,7 @@ export const stagesBTSSIO  = {
         nom: "Digital Eurêka",
         date: "du 03/06/24 au 05/07/24",
         imageStage: "/images/stages/digitalEureka.png",
+        nomImage: "Logo de l'entreprise Digital Eurêka",
         lienSiteInternet: "https://di-eureka.com",
         pdfTelecharge: "/telechargement/stages/digitalEureka_rapportStage_portfolioLucasDev.pdf",
         description: `Lors de mon stage chez Digital Eurêka, une entreprise située à Rouen spécialisée dans la création de sites 

@@ -32,9 +32,9 @@ export default function MesStages() {
       {selection === "BTS SIO" && (
         <Box>
           {stagesBTSSIOAffichees.map((key) => {
-            const { nom, description, imageStage, pdfTelecharge, date, lienSiteInternet } = stagesBTSSIO[key];
+            const { nom, description, imageStage, pdfTelecharge, date, lienSiteInternet, nomImage } = stagesBTSSIO[key];
             return (
-              <ElementPresentation key={key} nom={nom} texte={description} date={date} image={imageStage} lienSiteInternet={lienSiteInternet} pdfTelecharge={pdfTelecharge}/>
+              <ElementPresentation key={key} nom={nom} texte={description} date={date} image={imageStage} lienSiteInternet={lienSiteInternet} pdfTelecharge={pdfTelecharge} nomImage={nomImage} />
             );
           })}
         </Box>

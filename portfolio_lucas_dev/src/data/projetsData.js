@@ -3,6 +3,7 @@ export const projetsData = {
         nom: "Mon portfolio (actuel)",
         date: "Crée le 03/05/25",
         imageProjet: "/images/projets/personnel/monPortfolioActuel.png",
+        nomImage: "Image de mon portfolio actuel.",
         lienSiteInternet: "lucas-fauchart.com",
         lienGitHub: "https://github.com/lucas-fauchart/Mon-portfolio",
         description: `Ce projet est mon portfolio actuel, réalisé avec Next.js et Chakra UI. Il a pour but de présenter mes 
@@ -13,12 +14,14 @@ export const projetsData = {
         nom: "Nexa",
         date: "Crée le 15/01/25",
         imageProjet: "/images/projets/personnel/projetEnCours.png",
+        nomImage: "Image avec écrit dessus projet en cours",
         description: `<br/><br/><br/> Projet en cours. <br/><br/><br/>`,
     },
     foretDesOmbres: {
         nom: "Forêt des ombres",
         date: "Crée le 02/12/24",
         imageProjet: "/images/projets/personnel/foretDesOmbres.png",
+        nomImage: "Image du jeu Forêt des ombres.",
         projetTelecharge: "telechargement/projets/personnel/foret_des_ombres_portfolio_lucas_dev.zip",
         lienGitHub: "https://github.com/lucas-fauchart/Foret-des-ombres",
         description: `Ce projet est un jeu vidéo développé sur Visual Studio en utilisant le langage C# avec l'interface Windows 
@@ -32,6 +35,7 @@ export const projetsData = {
         date: "Crée le 17/06/24",
         imageProjet: "/images/projets/personnel/pixelRun.png",
         projetTelecharge: "telechargement/projets/personnel/pixel_run_portfolio_lucas_dev.zip",
+        nomImage: "Image de jeu Pixel Run.",
         lienGitHub: "https://github.com/lucas-fauchart/Pixel-Run",
         description: `Ce projet est un jeu vidéo développé avec le moteur Unity et le langage de programmation C#. Intitulé Pixel 
             Run, il s’agit d’un jeu de course infinie en 2D dans lequel le joueur doit éviter des ennemis sur son chemin tout en 
@@ -43,6 +47,7 @@ export const projetsData = {
         nom: "Mon portfolio avec wordpress (ancien portfolio)",
         date: "Crée le 09/01/24",
         imageProjet: "/images/projets/personnel/monPortfolioAvecWordpress.png",
+        nomImage: "Image de mon portfolio avec Wordpress.",
         lienSiteInternet: "http://lucas-fauchart.nexgate.ch",
         description: `Ce projet est mon ancien portfolio, conçu avec WordPress et l’extension Elementor, puis hébergé sur 
             Nexgate. Il présentait de manière claire et professionnelle l’ensemble de mon profil, incluant mes projets réalisés, 
@@ -54,6 +59,7 @@ export const projetsData = {
         nom: "TKT",
         date: "du 07/03/24 au 07/04/24",
         imageProjet: "/images/projets/btsSio/tkt.png",
+        nomImage: "Image de mon projet d'application web - TKT.",
         projetTelecharge: "telechargement/projets/btsSio/tkt_portfolio_lucas_dev.zip",
         lienGitHub: "https://github.com/lucas-fauchart/TKT",
         description: `Le projet a été réalisé pour l’agence TKT, spécialisée dans le développement d’applications web et mobiles 
@@ -67,6 +73,7 @@ export const projetsData = {
         nom: "Prep'Order",
         date: "du 15/11/24 au 16/12/24",
         imageProjet: "/images/projets/btsSio/prep_order.png",
+        nomImage: "Image de mon projet d'application métier - Prep'Order.",
         projetTelecharge: "telechargement/projets/btsSio/prep_order_portfolio_lucas_dev.zip",
         lienGitHub: "https://github.com/lucas-fauchart/Prep-Order",
         description: `Le projet a été réalisé pour l’entreprise Intermarché, dans le cadre de la modernisation des outils de 
@@ -80,6 +87,7 @@ export const projetsData = {
         nom: "Satomas",
         date: "du 27/09/24 au 11/10/24",
         imageProjet: "/images/projets/btsSio/satomas.png",
+        nomImage: "Image de mon projet de site vitrine - Satomas.",
         projetTelecharge: "telechargement/projets/btsSio/satomas_portfolio_lucas_dev.zip",
         lienGitHub: "https://github.com/lucas-fauchart/Satomas",
         description: `Le projet a été réalisé pour l’entreprise Maintenance Aero Services (MAS), spécialisée dans les opérations 
@@ -92,6 +100,7 @@ export const projetsData = {
         nom: "Comeleon",
         date: "du 20/09/24 au 18/10/24",
         imageProjet: "/images/projets/btsSio/comeleon.png",
+        nomImage: "Image de mon projet de site vitrine - L'art du bain.",
         projetTelecharge: "telechargement/projets/btsSio/comeleon_portfolio_lucas_dev.zip",
         lienGitHub: "https://github.com/lucas-fauchart/Comeleon",
         description: `Le projet a été réalisé pour l’agence Comeleon, spécialisée dans la création de sites et d'applications 
@@ -105,6 +114,7 @@ export const projetsData = {
         date: "du 07/05/24 au 23/05/24",
         imageProjet: "/images/projets/btsSio/prosante.png",
         projetTelecharge: "/telechargement/projets/btsSio/prosante_portfolio_lucas_dev.zip",
+        nomImage: "Image de mon projet - Prosanté.",
         description: `L’entreprise pour ce projet est Galaxy Swiss Bourdin (GSB), issue de la fusion de deux laboratoires 
             pharmaceutiques. L’objectif était de reprendre et améliorer une application C# nommée ProSanté, initialement abandonnée, 
             destinée à gérer les visites de représentants médicaux. En équipe, nous avons corrigé la première version de 
@@ -114,6 +124,7 @@ export const projetsData = {
         nom: "Elior Repas",
         date: "du 02/04/24 au 19/04/24",
         imageProjet: "/images/projets/btsSio/elior_repas.png",
+        nomImage: "Image de mon projet - Elior Repas.",
         projetTelecharge: "/telechargement/projets/btsSio/elior_repas_portfolio_lucas_dev.zip",
         description: `L’entreprise pour laquelle ce projet a été réalisé est Elior, spécialisée dans la 
             gestion de cantines. L’objectif était d’améliorer un site existant de commande de repas en appliquant la méthode MVC. 
@@ -124,6 +135,7 @@ export const projetsData = {
         nom: "Garage",
         date: "du 12/03/24 au 26/03/24",
         imageProjet: "/images/projets/btsSio/garage.png",
+        nomImage: "Image de mon projet - Garage.",
         projetTelecharge: "/telechargement/projets/btsSio/garage_portfolio_lucas_dev.zip",
         description: `L’entreprise pour laquelle j’ai réalisé ce projet est un garage souhaitant améliorer son site de gestion.
             Le but était de développer plusieurs fonctionnalités en respectant le modèle MVC (Modèle-Vue-Contrôleur), comme la 
@@ -134,6 +146,7 @@ export const projetsData = {
         nom: "CentreCall Tickets",
         date: "du 13/02/24 au 23/02/24",
         imageProjet: "/images/projets/btsSio/centreCall_tickets.png",
+        nomImage: "Image de mon projet - CentreCall Tickets.",
         projetTelecharge: "/telechargement/projets/btsSio/centrecall_tickets_portfolio_lucas_dev.zip",
         description: `L'entreprise pour laquelle j'ai réalisé ce projet est CentreCall, spécialisée dans la gestion de 
             tickets d’incident. Le projet consistait à améliorer une application C# existante utilisée pour suivre et traiter 
@@ -143,6 +156,7 @@ export const projetsData = {
         nom: "GSB Vistat",
         date: "du 30/01/24 au 09/02/24",
         imageProjet: "/images/projets/btsSio/GSB_vistat.png",
+        nomImage: "Image de mon projet - GSB Vistat.",
         projetTelecharge: "/telechargement/projets/btsSio/GSB_vistat_portfolio_lucas_dev.zip",
         description: `L’entreprise pour laquelle nous avons réalisé le projet est la DSI, qui gère les frais de déplacement. 
             Notre objectif était de produire des bilans de remboursement, détaillés par secteur, région et département, 
@@ -154,6 +168,7 @@ export const projetsData = {
         nom: "Laboratoire GSB",
         date: "du 12/12/23 au 19/12/23",
         imageProjet: "/images/projets/btsSio/laboratoire_GSB.png",
+        nomImage: "Image de mon projet - Laboratoire GSB.",
         projetTelecharge: "/telechargement/projets/btsSio/laboratoire_GSB_portfolio_lucas_dev.zip",
         description: `L'entreprise pour laquelle j'ai réalisé le projet est GSB, un laboratoire pharmaceutique qui gère des médicaments. 
             Le but du projet était de développer une application en mode console permettant aux employés de gérer les ventes de 

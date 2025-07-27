@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "FAUCHART Lucas - Portfolio developpeur d'application web/mobile",
-  description: "Portfolio de FAUCHART Lucas",
+  title: "FAUCHART Lucas - Portfolio développeur d'application web/mobile",
+  description: "Étudiant en développement d'applications web et mobile, je suis actuellement à la recherche d'une alternance pour mettre mes compétences en pratique.",
   icons: {
     icon: "/images/lf.png",
   },

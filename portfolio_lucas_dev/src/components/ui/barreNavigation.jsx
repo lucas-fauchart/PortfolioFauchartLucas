@@ -31,7 +31,7 @@ export default function Navbar() {
     <Box position="fixed" top="0" left="0" right="0" bg="#1F2126" px={6} py={isScrolled ? 3 : 4} color="white" zIndex="100" transition="all 0.3s ease" boxShadow={isScrolled ? "md" : "none"}>
       <Flex justify="space-between" align="center">
         <Flex align="center" gap={3}>
-          <Image src="/images/lf.png" boxSize={isScrolled ? "30px" : "40px"} transition="all 0.3s ease" />
+          <Image src="/images/lf.png" alt="Logo LF pour Lucas FAUCHART" boxSize={isScrolled ? "30px" : "40px"} transition="all 0.3s ease" />
 
           <Text fontWeight="bold" fontSize={isScrolled ? 16 : 20} transition="all 0.3s ease">
             FAUCHART Lucas

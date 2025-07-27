@@ -6,12 +6,6 @@ import BoxCompetence from "@/components/boxCompetence";
 import BoutonRetourHautPage from "@/components/boutonRetourHautPage";
 import { competencesData } from "@/data/competencesData";
 
-export const metadata = {
-  title: "Mes compétences – FAUCHART Lucas",
-  description:
-    "Découvrez mes compétences en développement, ainsi que les technologies et outils que je maîtrise.",
-};
-
 export default function MesCompetences() {
 
   const toutesLesCompetences = Object.values(competencesData);

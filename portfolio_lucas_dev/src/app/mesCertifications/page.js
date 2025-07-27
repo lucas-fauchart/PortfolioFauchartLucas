@@ -8,12 +8,6 @@ import Certification from "@/components/certification";
 import BoutonRetourHautPage from "@/components/boutonRetourHautPage";
 import { certificationsData } from "@/data/certificationsData";
 
-export const metadata = {
-  title: "Mes certifications – FAUCHART Lucas",
-  description:
-    "Consultez les certifications que j'ai obtenues dans diverts domaines.",
-};
-
 export default function MesCertifications() {
 
   const [selection, setSelection] = useState("Cybersécurité");

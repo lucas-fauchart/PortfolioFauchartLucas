@@ -8,12 +8,6 @@ import Bouton1Choix from "@/components/bouton1Choix";
 import BoutonRetourHautPage from "@/components/boutonRetourHautPage";
 import { stagesBTSSIO } from "@/data/stagesData";
 
-export const metadata = {
-  title: "Mes stages – FAUCHART Lucas",
-  description:
-    "Découvrez mes stages que j'ai réalisés dans le cadre de mes formations.",
-};
-
 export default function MesStages() {
 
   const [selection, setSelection] = useState("BTS SIO");

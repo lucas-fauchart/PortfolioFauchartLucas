@@ -8,6 +8,12 @@ import Bouton2Choix from "@/components/bouton2Choix";
 import BoutonRetourHautPage from "@/components/boutonRetourHautPage";
 import { projetsBTSSIO, projetsPersonnel } from "@/data/projetsData";
 
+export const metadata = {
+  title: "Mes projets – FAUCHART Lucas",
+  description:
+    "Découvrez mes projets réalisés pendant le BTS SIO ainsi que mes projets personnels.",
+};
+
 export default function MesProjets() {
 
   const [selection, setSelection] = useState("BTS SIO");

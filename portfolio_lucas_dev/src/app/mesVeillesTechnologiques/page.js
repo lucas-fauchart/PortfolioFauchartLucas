@@ -6,6 +6,12 @@ import ElementPresentation from "@/components/elementPresentation";
 import BoutonRetourHautPage from "@/components/boutonRetourHautPage";
 import { veillesTechnologiquesData } from "@/data/veillesTechnologiquesData";
 
+export const metadata = {
+  title: "Mes veilles technologiques – FAUCHART Lucas",
+  description:
+    "Retrouvez mes veilles technologiques sur les dernières tendances des frameworks.",
+};
+
 export default function MesVeillesTechnologiques() {
 
   const veillesTechnologiqueAffichees = Object.keys(veillesTechnologiquesData);

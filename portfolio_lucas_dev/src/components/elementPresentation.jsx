@@ -3,7 +3,7 @@
 import {Box, Flex, Text, Image, IconButton, Link} from "@chakra-ui/react";
 import { LuDownload, LuArrowRight, LuGithub, LuGlobe, LuFileText } from "react-icons/lu";
 
-export default function ElementPresentation({ texte, nom, date, image, projetTelecharge, lienGitHub, lienSiteInternet, pdfTelecharge}) {
+export default function ElementPresentation({ texte, nom, date, image, projetTelecharge, lienGitHub, lienSiteInternet, pdfTelecharge, nomImage}) {
   return (
     <Box borderRadius={20} bg={"#1F2126"} borderWidth={8} borderStyle={"solid"} borderColor={"#3D4249"} marginBottom={12} mx={[4, 12, 24, 48]}>
       <Flex direction={{ base: "column", md: "column", lg: "row" }} align="center">
@@ -50,7 +50,7 @@ export default function ElementPresentation({ texte, nom, date, image, projetTel
         </Flex>
 
         <Flex justify="flex-start">
-          <Image mb={{base :0, md: 0, lg:0}} src={image} borderBottomLeftRadius={{base: 12, md: 12, lg: 0}} 
+          <Image alt={nomImage} mb={{base :0, md: 0, lg:0}} src={image} borderBottomLeftRadius={{base: 12, md: 12, lg: 0}} 
             borderTopLeftRadius={{base: 0, md: 12, lg: 0}} borderBottomRightRadius={{base: 12, md: 12, lg: 12}} 
             borderTopRightRadius={{base: 0, md: 12, lg: 12}} order={{ base: 0, md: 1 }} 
             maxW={{ base: "100%",  md: "500px", lg: "400px" }} w={{base: "100%", md: "100%", lg: "100%"}} h="auto" 

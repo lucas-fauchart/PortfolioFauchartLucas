@@ -25,10 +25,10 @@ export default function MesVeillesTechnologiques() {
 
         <Box>
             {veillesTechnologiqueAffichees.map((key) => {
-                const { nom, description, date, imageVeilleTechnologique, veilleTechnologiqueTelecharge } = veillesTechnologiquesData[key];
+                const { nom, description, date, imageVeilleTechnologique, veilleTechnologiqueTelecharge, nomImage } = veillesTechnologiquesData[key];
 
                 return (
-                    <ElementPresentation key={key} texte={description} nom={nom} date={date} image={imageVeilleTechnologique} pdfTelecharge={veilleTechnologiqueTelecharge}/>
+                    <ElementPresentation key={key} texte={description} nom={nom} date={date} image={imageVeilleTechnologique} pdfTelecharge={veilleTechnologiqueTelecharge} nomImage={nomImage}/>
                 );
             })}
         </Box>

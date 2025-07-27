@@ -35,9 +35,9 @@ export default function MesCertifications() {
       {selection === "Cybersécurité" && (
         <Box>
           {certificationsCybersecuriteAffichees.map((key) => {
-            const { nom, description, imageCertification, images } = certificationsData[key];
+            const { nom, description, imageCertification, images, nomImage } = certificationsData[key];
               return (
-                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images}/>
+                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images} nomImage={nomImage}/>
               );
           })}
         </Box>
@@ -46,9 +46,9 @@ export default function MesCertifications() {
       {selection === "Développement Web & Mobile" && (
         <Box>
           {certificationsDeveloppementWebMobileAffichees.map((key) => {
-            const { nom, description, imageCertification, images } = certificationsData[key];
+            const { nom, description, imageCertification, images, nomImage } = certificationsData[key];
               return (
-                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images}/>
+                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images} nomImage={nomImage}/>
               );
           })}
         </Box>
@@ -57,9 +57,9 @@ export default function MesCertifications() {
       {selection === "Compétences Numériques" && (
         <Box>
           {certificationsCompetencesNumériquesAffichees.map((key) => {
-            const { nom, description, imageCertification, images } = certificationsData[key];
+            const { nom, description, imageCertification, images, nomImage } = certificationsData[key];
               return (
-                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images}/>
+                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images} nomImage={nomImage}/>
               );
           })}
         </Box>
@@ -68,9 +68,9 @@ export default function MesCertifications() {
       {selection === "Expression écrite" && (
         <Box>
           {certificationsExpressionEcriteAffichees.map((key) => {
-            const { nom, description, imageCertification, images } = certificationsData[key];
+            const { nom, description, imageCertification, images, nomImage } = certificationsData[key];
               return (
-                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images}/>
+                <Certification key={key} nom={nom} description={description} imageCertification={imageCertification} images={images} nomImage={nomImage}/>
               );
           })}
         </Box>

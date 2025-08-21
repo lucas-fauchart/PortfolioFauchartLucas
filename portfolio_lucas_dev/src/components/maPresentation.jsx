@@ -10,7 +10,7 @@ export default function MaPresentation() {
     return (
         <Box  bg="#1F2126">
             <Flex  direction="column" minH={{ base: "100vh", md: "100vh" }} justify="center" >
-                <Text textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
+                <Text color={"#FFFFFF"} textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
                     QUI SUIS-JE ?
                 </Text>
 

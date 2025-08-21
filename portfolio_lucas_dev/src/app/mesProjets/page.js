@@ -20,7 +20,7 @@ export default function MesProjets() {
 
       <BoutonRetourHautPage/>
 
-      <Text bg={"#1F2126"} textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={32} paddingBottom={2}>
+      <Text color={"#FFFFFF"} bg={"#1F2126"} textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={32} paddingBottom={2}>
         MES PROJETS
       </Text>
 

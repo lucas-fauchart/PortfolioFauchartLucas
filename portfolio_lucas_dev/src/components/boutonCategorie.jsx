@@ -20,7 +20,7 @@ export default function BoutonCategorie({nom, icon: Icon, description, lienPage}
                     <Flex direction={{ base: "column", md: "row" }} justify="space-between" align={{ base: "center", md: "center" }} mb={2}>
 
                         <Flex direction="column" marginLeft={{ base: 0, md: 4 }} textAlign={{ base: "center", md: "left" }}>
-                            <Text fontWeight="bold" fontSize={["xl", "2xl", "3xl"]}>
+                            <Text color={"#FFFFFF"} fontWeight="bold" fontSize={["xl", "2xl", "3xl"]}>
                                 {nom}
                             </Text>
                             
@@ -30,7 +30,7 @@ export default function BoutonCategorie({nom, icon: Icon, description, lienPage}
                         </Flex>
 
                         <Box fontSize={["40px", "50px", "60px"]} mt={{ base: 4, md: 0 }}>
-                            {estSurvole ? <LuArrowRight /> : <Icon />}
+                            {estSurvole ? <LuArrowRight color="#FFFFFF"/> : <Icon color="#FFFFFF"/>}
                         </Box>
 
                     </Flex>     

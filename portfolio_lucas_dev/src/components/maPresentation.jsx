@@ -15,7 +15,7 @@ export default function MaPresentation() {
                 </Text>
 
                 <BoxPresentation icon={LuUser} texte={`Je m'appelle Lucas. J’ai obtenu mon BTS SIO au campus Carlos-Acutis de Vernon.
-                Je souhaite maintenant poursuivre mes études vers un bachelor en développement d’applications web et/ou mobiles.
+                Je souhaite maintenant poursuivre mes études vers un bachelor en développement web/mobile.
                 C’est au cours de mon BTS que ma passion pour le développement s’est affirmée,
                 à travers différents projets concrets que vous pouvez découvrir sur ce portfolio.`}/>
 

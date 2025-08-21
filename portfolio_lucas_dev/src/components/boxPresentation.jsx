@@ -9,10 +9,10 @@ export default function BoxPresentation({ icon: Icon, texte }) {
             <Flex direction={{ base: "column", md: "row" }} align="center" justify="center">
                 
                 <Flex borderLeftRadius={{base : 12, sm : 0}} marginTop={{base : 2, md: 0}} borderRadius={{base : 12, sm : 12}} bg={"#1F2126"}>
-                    <Icon size={"70"} style={{ margin: 35 }} />
+                    <Icon color={"#FFFFFF"} size={"70"} style={{ margin: 35 }} />
                 </Flex> 
 
-                <Text fontSize={["sm", "md", "lg"]} px={8} py={{base: 4, sm: 4}} textAlign={"justify"}>
+                <Text color={"#FFFFFF"} fontSize={["sm", "md", "lg"]} px={8} py={{base: 4, sm: 4}} textAlign={"justify"}>
                     {texte}
                 </Text>
             </Flex>

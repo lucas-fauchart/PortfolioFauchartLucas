@@ -10,7 +10,7 @@ export default function TousBoutonsCategories() {
         <Box  bg="#3D4249">
             <Flex  direction="column" minH={{ base: "100vh", md: "100vh" }} justify="center" >
 
-                <Text textAlign="center" fontSize={{base: "2xl", md: "4xl"}} mx={{base : 10, md : 0}} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
+                <Text color={"#FFFFFF"} textAlign="center" fontSize={{base: "2xl", md: "4xl"}} mx={{base : 10, md : 0}} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
                     CE QUE VOUS RETROUVEZ SUR MON PORTFOLIO
                 </Text>
 

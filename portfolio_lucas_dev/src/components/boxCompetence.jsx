@@ -8,7 +8,7 @@ export default function BoxCompetence({ title, logos = [], noms = [], niveaux = 
     <Box bg="#1F2126" p={10} mx={"auto"} borderRadius="xl"  w={fullWidth ? "90%" : "80%"} mb={noMarginBottom ? 0 : 14} h="100%">
       
       {title && (
-        <Text color="white" fontSize={["md", "lg", "xl"]} fontWeight="bold" mb={4} pt={{ base: 6, md: 6, lg: 0 }} textAlign="center">
+        <Text color={"#FFFFFF"} fontSize={["md", "lg", "xl"]} fontWeight="bold" mb={4} pt={{ base: 6, md: 6, lg: 0 }} textAlign="center">
           {title}
         </Text>
       )}
@@ -22,7 +22,7 @@ export default function BoxCompetence({ title, logos = [], noms = [], niveaux = 
                 <Image src={logo} alt={nomImage[index] || ""} boxSize={{ base: "42px", md: "60px" }} objectFit="cover"/>
               </Box>
 
-              <Text color="white" fontSize={{ base: "xs", md: "md" }} textAlign="center" maxW={{ base: "136px", md: "136px" }} mt={2}>
+              <Text color={"#FFFFFF"} fontSize={{ base: "xs", md: "md" }} textAlign="center" maxW={{ base: "136px", md: "136px" }} mt={2}>
                 {noms[index] || ""}
               </Text>
 

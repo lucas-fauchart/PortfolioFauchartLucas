@@ -33,7 +33,7 @@ export default function Navbar() {
         <Flex align="center" gap={3}>
           <Image src="/images/lf.png" alt="Logo LF pour Lucas FAUCHART" boxSize={isScrolled ? "30px" : "40px"} transition="all 0.3s ease" />
 
-          <Text fontWeight="bold" fontSize={isScrolled ? 16 : 20} transition="all 0.3s ease">
+          <Text color={"#FFFFFF"} fontWeight="bold" fontSize={isScrolled ? 16 : 20} transition="all 0.3s ease">
             FAUCHART Lucas
           </Text>
         </Flex>

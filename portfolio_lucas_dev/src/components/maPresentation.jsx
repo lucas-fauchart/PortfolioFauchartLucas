@@ -10,12 +10,12 @@ export default function MaPresentation() {
     return (
         <Box  bg="#1F2126">
             <Flex  direction="column" minH={{ base: "100vh", md: "100vh" }} justify="center" >
-                <Text textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
+                <Text color={"#FFFFFF"} textAlign="center" fontSize={["2xl", "3xl", "4xl"]} fontWeight="bold" paddingTop={2} paddingBottom={{ base: 10, md: 16 }}>
                     QUI SUIS-JE ?
                 </Text>
 
                 <BoxPresentation icon={LuUser} texte={`Je m'appelle Lucas. J’ai obtenu mon BTS SIO au campus Carlos-Acutis de Vernon.
-                Je souhaite maintenant poursuivre mes études vers un bachelor en développement d’applications web et/ou mobiles.
+                Je souhaite maintenant poursuivre mes études vers un bachelor en développement web/mobile.
                 C’est au cours de mon BTS que ma passion pour le développement s’est affirmée,
                 à travers différents projets concrets que vous pouvez découvrir sur ce portfolio.`}/>
 

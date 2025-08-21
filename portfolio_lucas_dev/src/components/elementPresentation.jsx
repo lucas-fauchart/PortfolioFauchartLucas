@@ -11,7 +11,7 @@ export default function ElementPresentation({ texte, nom, date, image, projetTel
         <Flex direction="column" flex="1" px={12} py={{base : 6, md : 6, lg: 2}}>
 
           <Flex direction={{ base: "column", md: "column", lg: "row" }} justify="space-between" align={{ base: "center", md: "center" }} textAlign={{ base: "center", md: "left" }} mb={6}>
-            <Text fontWeight="semibold" fontSize={["md", "lg"]}>
+            <Text color={"#FFFFFF"} fontWeight="semibold" fontSize={["md", "lg"]}>
               {nom}
             </Text>
             <Text fontSize={["sm", "md"]} color="gray.400" mt={{ base: 1, md: 0 }}>
@@ -19,7 +19,7 @@ export default function ElementPresentation({ texte, nom, date, image, projetTel
             </Text>
           </Flex>
 
-          <Text fontSize={["xs", "sm", "md"]} fontWeight="normal" textAlign="justify" dangerouslySetInnerHTML={{ __html: texte }}/>
+          <Text color={"#FFFFFF"} fontSize={["xs", "sm", "md"]} fontWeight="normal" textAlign="justify" dangerouslySetInnerHTML={{ __html: texte }}/>
 
           <Flex justify={{ base: "center", md: "center", lg:"flex-end" }} align="center" gap={2} mt={8} bflexWrap="wrap">
 

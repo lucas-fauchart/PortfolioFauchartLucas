@@ -17,7 +17,7 @@ export default function Certification({ nom, description, imageCertification, im
             <Flex borderRadius={20} bg={"#1F2126"} direction={{ base: "column", md: "row", lg: "row" }} justify="space-between" align={{ base: "center", md: "center" }}  mb={6} mx="auto" w={{ base: "85%", md: "80%", lg: "75%" }}>
                 <Flex direction="column" flex="1" px={{base : 8, md : 8, lg: 12}} py={8}>
                     <Flex justify={{ base: "center", md: "flex-start" }}>
-                        <Text fontWeight="semibold" fontSize={["md", "lg"]} mb={2} textAlign={{ base: "center", md: "left" }}>
+                        <Text color={"#FFFFFF"} fontWeight="semibold" fontSize={["md", "lg"]} mb={2} textAlign={{ base: "center", md: "left" }}>
                             {nom}
                         </Text>
                     </Flex>

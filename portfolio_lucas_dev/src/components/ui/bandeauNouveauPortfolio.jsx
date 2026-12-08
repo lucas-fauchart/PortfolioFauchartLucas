@@ -109,7 +109,7 @@ export function BandeauNouveauPortfolio() {
               <Text color="whiteAlpha.500">:</Text>
               <Box bg="whiteAlpha.200" color="white" px={2} py={0.5} borderRadius="md">
                 {temps.s}
-                <Text as="span" fontSize="12px" ml={0.5}>s</Text>
+                <Text as="span" fontSize="12px" color="red.400" ml={0.5}>s</Text>
               </Box>
             </HStack>
           ) : (

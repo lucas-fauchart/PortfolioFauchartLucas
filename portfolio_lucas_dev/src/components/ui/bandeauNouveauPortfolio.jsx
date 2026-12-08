@@ -14,11 +14,8 @@ const defilementRubalise = keyframes`
 
 export function BandeauNouveauPortfolio() {
   const [temps, setTemps] = useState({ j: "00", h: "00", m: "00", s: "00", fini: false })
-  const [monte, setMonte] = useState(false)
 
   useEffect(() => {
-    setMonte(true)
-
     const majTimer = () => {
       const diff = new Date(DATE_LANCEMENT).getTime() - new Date().getTime()
       if (diff <= 0) {
@@ -41,7 +38,6 @@ export function BandeauNouveauPortfolio() {
     return () => clearInterval(interval)
   }, [])
 
-  if (!monte) return null
 
   return (
     <Box

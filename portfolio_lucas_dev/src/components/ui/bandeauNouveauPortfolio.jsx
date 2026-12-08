@@ -107,7 +107,7 @@ export function BandeauNouveauPortfolio() {
                 <Text as="span" color="red.400" fontSize="12px" ml={0.5}>m</Text>
               </Box>
               <Text color="whiteAlpha.500">:</Text>
-              <Box bg="red.600" color="white" px={2} py={0.5} borderRadius="md">
+              <Box bg="whiteAlpha.200" color="white" px={2} py={0.5} borderRadius="md">
                 {temps.s}
                 <Text as="span" fontSize="12px" ml={0.5}>s</Text>
               </Box>
